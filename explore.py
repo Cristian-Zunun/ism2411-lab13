@@ -26,4 +26,14 @@ print(top_5)
 
 big_south = df[(df['region'] == 'South') & (df['revenue'] > 1000)]
 
+# Exercise 5
+df['per_unit'] = df['revenue'] / df['quantity']
+print(df.head())
+
+
+# Exercise 6
+print(df['region'].unique()) # Method 1
+
+
+print(df['region'].value_counts()) # Method 2
 
